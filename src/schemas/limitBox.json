@@ -1,0 +1,9 @@
+[
+	{ "title": "Temperatura", "parameter": "temperature" },
+	{ "title": "Umidade", "parameter": "moisture" },
+	{ "title": "Condutividade", "parameter": "conductivity" },
+	{ "title": "pH", "parameter": "ph" },
+	{ "title": "Fósforo", "parameter": "phosphorus" },
+	{ "title": "Nitrogênio", "parameter": "nitrogen" },
+	{ "title": "Potássio", "parameter": "potassium" }
+]

@@ -1,0 +1,124 @@
+{
+	"temperature": {
+		"colorRange": [
+			{ "color": [0, 0, 0, 0], "value": 0 },
+			{ "color": [0, 191, 255], "value": 12.5 },
+			{ "color": [0, 255, 0], "value": 25 },
+			{ "color": [255, 255, 0], "value": 37.5 },
+			{ "color": [255, 0, 0], "value": 50 }
+		],
+		"colorDomain": [0, 50],
+		"realColorDomain": [0, 50]
+	},
+	"moisture": {
+		"colorRange": [
+			{ "color": [0, 0, 0, 0], "value": 0 },
+			{ "color": [0, 191, 255], "value": 25 },
+			{ "color": [0, 255, 0], "value": 50 },
+			{ "color": [255, 255, 0], "value": 75 },
+			{ "color": [255, 0, 0], "value": 100 }
+		],
+		"colorDomain": [0, 100],
+		"realColorDomain": [0, 100]
+	},
+	"ph": {
+		"colorRange": [
+			{ "color": [255, 255, 255, 0.9], "value": 0 },
+			{ "color": [241, 36, 42], "value": 1 },
+			{ "color": [247, 87, 47], "value": 2 },
+			{ "color": [255, 167, 59], "value": 3 },
+			{ "color": [255, 206, 64], "value": 4 },
+			{ "color": [222, 226, 73], "value": 5 },
+			{ "color": [146, 202, 81], "value": 6 },
+			{ "color": [51, 182, 84], "value": 7 },
+			{ "color": [0, 160, 85], "value": 8 },
+			{ "color": [0, 164, 99], "value": 9 },
+			{ "color": [0, 187, 188], "value": 10 },
+			{ "color": [0, 134, 200], "value": 11 },
+			{ "color": [34, 86, 162], "value": 12 },
+			{ "color": [65, 61, 151], "value": 13 },
+			{ "color": [79, 59, 148], "value": 14 },
+			{ "color": [45, 44, 134], "value": 15 }
+		],
+		"colorDomain": [0, 15],
+		"realColorDomain": [0, 14]
+	},
+	"nitrogen": {
+		"colorRange": [
+			{ "color": [247, 36, 42, 0.9], "value": 0 },
+			{ "color": [247, 87, 47], "value": 2 },
+			{ "color": [255, 167, 59], "value": 3 },
+			{ "color": [255, 206, 64], "value": 4 },
+			{ "color": [222, 226, 73], "value": 5 },
+			{ "color": [146, 202, 81], "value": 6 },
+			{ "color": [51, 182, 84], "value": 8 },
+			{ "color": [0, 160, 85], "value": 12 },
+			{ "color": [0, 164, 99], "value": 16 },
+			{ "color": [50, 202, 54], "value": 20 },
+			{ "color": [21, 182, 24], "value": 24 },
+			{ "color": [50, 202, 54], "value": 28 },
+			{ "color": [0, 164, 99], "value": 32 },
+			{ "color": [0, 160, 85], "value": 36 },
+			{ "color": [51, 182, 84], "value": 40 },
+			{ "color": [222, 226, 73], "value": 44 },
+			{ "color": [232, 236, 83], "value": 48 },
+			{ "color": [255, 206, 64], "value": 52 },
+			{ "color": [255, 167, 59], "value": 56 },
+			{ "color": [247, 87, 47], "value": 60 },
+			{ "color": [241, 36, 42], "value": 60 }
+		],
+		"colorDomain": [0, 60],
+		"realColorDomain": [0, 60]
+	},
+
+	"phosphorus": {
+		"colorRange": [
+			{ "color": [247, 36, 42, 0.9], "value": 0 },
+			{ "color": [247, 87, 47], "value": 2 },
+			{ "color": [255, 167, 59], "value": 4 },
+			{ "color": [255, 206, 64], "value": 6 },
+			{ "color": [222, 226, 73], "value": 7 },
+			{ "color": [146, 202, 81], "value": 8 },
+			{ "color": [51, 182, 84], "value": 9 },
+			{ "color": [0, 202, 54], "value": 10 },
+			{ "color": [0, 230, 10], "value": 11 },
+			{ "color": [50, 202, 54], "value": 12 },
+			{ "color": [21, 182, 24], "value": 13 },
+			{ "color": [50, 202, 54], "value": 14 },
+			{ "color": [0, 164, 99], "value": 15 },
+			{ "color": [216, 210, 4], "value": 16 },
+			{ "color": [218, 220, 64], "value": 17 },
+			{ "color": [222, 226, 73], "value": 18 },
+			{ "color": [255, 167, 59], "value": 19 },
+			{ "color": [241, 36, 42], "value": 20 }
+		],
+		"colorDomain": [0, 20],
+		"realColorDomain": [0, 20]
+	},
+	"potassium": {
+		"colorRange": [
+			{ "color": [247, 36, 42, 0.9], "value": 0 },
+			{ "color": [247, 87, 47], "value": 20 },
+			{ "color": [255, 167, 59], "value": 40 },
+			{ "color": [255, 206, 64], "value": 60 },
+			{ "color": [192, 196, 73], "value": 80 },
+			{ "color": [0, 160, 85], "value": 100 },
+			{ "color": [0, 178, 85], "value": 120 },
+			{ "color": [0, 194, 99], "value": 140 },
+			{ "color": [50, 202, 54], "value": 160 },
+			{ "color": [21, 182, 24], "value": 180 },
+			{ "color": [50, 202, 54], "value": 200 },
+			{ "color": [0, 164, 99], "value": 220 },
+			{ "color": [0, 160, 85], "value": 240 },
+			{ "color": [146, 202, 81], "value": 260 },
+			{ "color": [186, 200, 78], "value": 280 },
+			{ "color": [222, 226, 73], "value": 300 },
+			{ "color": [255, 206, 64], "value": 320 },
+			{ "color": [255, 167, 59], "value": 340 },
+			{ "color": [247, 87, 47], "value": 360 },
+			{ "color": [241, 36, 42], "value": 380 }
+		],
+		"colorDomain": [0, 380],
+		"realColorDomain": [0, 380]
+	}
+}

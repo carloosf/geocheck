@@ -1,0 +1,62 @@
+[
+	{
+		"field": "Temperatura",
+		"value": "temperature"
+	},
+	{
+		"field": "Umidade",
+		"value": "moisture"
+	},
+	{
+		"field": "pH",
+		"value": "ph"
+	},
+	{
+		"field": "Condutividade",
+		"value": "conductivity"
+	},
+	{
+		"field": "Potássio",
+		"value": "potassium"
+	},
+	{
+		"field": "Nitrogênio",
+		"value": "nitrogen"
+	},
+	{
+		"field": "Fósforo",
+		"value": "phosphorus"
+	},
+	{
+		"field": "Peso",
+		"value": "weight"
+	},
+	{
+		"field": "Modelo",
+		"value": "model"
+	},
+	{
+		"field": "Tensão de alimentação",
+		"value": "inputVoltage"
+	},
+	{
+		"field": "Consumo máximo",
+		"value": "maxConsumption"
+	},
+	{
+		"field": "Sinal de saída",
+		"value": "outputSignal"
+	},
+	{
+		"field": "Categoria da proteção",
+		"value": "protectionCategory"
+	},
+	{
+		"field": "Dimensões (CxLxA)",
+		"value": "dimensions"
+	},
+	{
+		"field": "Datasheet",
+		"value": ""
+	}
+]
